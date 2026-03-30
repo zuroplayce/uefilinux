@@ -1,0 +1,2 @@
+# uefilinux
+UEFI LINUX GPT GPARTED
